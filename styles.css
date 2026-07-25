@@ -4,7 +4,7 @@
   --ink: #18251b;
   --paper: #f1eadc;
   --vert: #526441;
-  --accent: #b89438;
+  --accent: #d4a72c;
   --line: rgba(241, 234, 220, 0.3);
 }
 
@@ -42,23 +42,11 @@ a {
 
 .wordmark {
   display: flex;
-  align-items: center;
-  gap: 14px;
+  flex-direction: column;
   font-family: "Instrument Serif", Georgia, serif;
   font-size: clamp(1.4rem, 2.2vw, 2rem);
   line-height: 0.82;
   text-decoration: none;
-}
-
-.wordmark-mark {
-  width: clamp(22px, 2.8vw, 30px);
-  height: auto;
-  flex-shrink: 0;
-}
-
-.wordmark-text {
-  display: flex;
-  flex-direction: column;
 }
 
 nav {
